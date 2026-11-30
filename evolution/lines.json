@@ -1,5 +1,5 @@
 {
- "generation": 2,
+ "generation": 3,
  "prompt": "a lonely little creature speaks to a visitor. it says: i ",
  "env": {
   "model": "SimpleStories/SimpleStories-V2-5M",
@@ -11,16 +11,16 @@
   "line_floor": 5.5,
   "head_punctuation": "!-.:;?",
   "agent_floor": 4.6,
-  "drawn": 256,
-  "examined": 225,
+  "drawn": 248,
+  "examined": 219,
   "published": 192,
-  "rejected": 33,
+  "rejected": 27,
   "duplicate": 0,
-  "rejected_pct": 14.7,
+  "rejected_pct": 12.3,
   "per_agent": [
    {
-    "examined": 25,
-    "rejected": 1,
+    "examined": 26,
+    "rejected": 2,
     "duplicate": 0,
     "drawn": 32,
     "published": 24,
@@ -37,8 +37,8 @@
     "slot": 1
    },
    {
-    "examined": 28,
-    "rejected": 4,
+    "examined": 29,
+    "rejected": 5,
     "duplicate": 0,
     "drawn": 32,
     "published": 24,
@@ -46,40 +46,13 @@
     "slot": 2
    },
    {
-    "examined": 32,
-    "rejected": 8,
+    "examined": 30,
+    "rejected": 6,
     "duplicate": 0,
     "drawn": 32,
     "published": 24,
     "short": false,
     "slot": 3
-   },
-   {
-    "examined": 28,
-    "rejected": 4,
-    "duplicate": 0,
-    "drawn": 32,
-    "published": 24,
-    "short": false,
-    "slot": 4
-   },
-   {
-    "examined": 26,
-    "rejected": 2,
-    "duplicate": 0,
-    "drawn": 32,
-    "published": 24,
-    "short": false,
-    "slot": 5
-   },
-   {
-    "examined": 34,
-    "rejected": 10,
-    "duplicate": 0,
-    "drawn": 40,
-    "published": 24,
-    "short": false,
-    "slot": 6
    },
    {
     "examined": 24,
@@ -88,1162 +61,1189 @@
     "drawn": 24,
     "published": 24,
     "short": false,
+    "slot": 4
+   },
+   {
+    "examined": 25,
+    "rejected": 1,
+    "duplicate": 0,
+    "drawn": 32,
+    "published": 24,
+    "short": false,
+    "slot": 5
+   },
+   {
+    "examined": 26,
+    "rejected": 2,
+    "duplicate": 0,
+    "drawn": 32,
+    "published": 24,
+    "short": false,
+    "slot": 6
+   },
+   {
+    "examined": 31,
+    "rejected": 7,
+    "duplicate": 0,
+    "drawn": 32,
+    "published": 24,
+    "short": false,
     "slot": 7
    }
   ]
  },
  "lines": [
   {
-   "id": "g2-a0-l00",
+   "id": "g3-a0-l00",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i meet a kind girl who can make the best things."
+   "lineage": "f0",
+   "text": "i tell the tale of a brave hero who cannot help a one."
   },
   {
-   "id": "g2-a0-l01",
+   "id": "g3-a0-l01",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i need help the go of the trickser and wear dark clothes with strange, fun."
+   "lineage": "f0",
+   "text": "i for an achieary to their family, full of love and warmth."
   },
   {
-   "id": "g2-a0-l02",
+   "id": "g3-a0-l02",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i see this being happy."
+   "lineage": "f0",
+   "text": "i find a strange magic inside."
   },
   {
-   "id": "g2-a0-l03",
+   "id": "g3-a0-l03",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i seek your honesty."
+   "lineage": "f0",
+   "text": "i qu griely out about my quest for adventure."
   },
   {
-   "id": "g2-a0-l04",
+   "id": "g3-a0-l04",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i leo watch over you, your eyes still full of stars."
+   "lineage": "f0",
+   "text": "i travels at dawn, to bring hope to life."
   },
   {
-   "id": "g2-a0-l05",
+   "id": "g3-a0-l05",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i rule this friends with a new love - sharing love, and i feel the same hope for my lost cat."
+   "lineage": "f0",
+   "text": "i oh not because of the lights they danced and the moon whispering."
   },
   {
-   "id": "g2-a0-l06",
+   "id": "g3-a0-l06",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i share stories of my dreams, of sharing and caring."
+   "lineage": "f0",
+   "text": "i could not stay in the land but look surprised."
   },
   {
-   "id": "g2-a0-l07",
+   "id": "g3-a0-l07",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i be from the moon plants, and they wear him one by one."
+   "lineage": "f0",
+   "text": "i wait for the first time, but the words is lost in the stories we told."
   },
   {
-   "id": "g2-a0-l08",
+   "id": "g3-a0-l08",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i help the brave, but it is not easy to accept."
+   "lineage": "f0",
+   "text": "i win a dark dream."
   },
   {
-   "id": "g2-a0-l09",
+   "id": "g3-a0-l09",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i win for having a garden full of flowers."
+   "lineage": "f0",
+   "text": "i m jean wrote of a magical book, one filled with love and compassion."
   },
   {
-   "id": "g2-a0-l10",
+   "id": "g3-a0-l10",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i do not help but only trust the beauty of friendship."
+   "lineage": "f0",
+   "text": "i amorance of the world."
   },
   {
-   "id": "g2-a0-l11",
+   "id": "g3-a0-l11",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i find a hidden treasure, but it is not gold."
+   "lineage": "f0",
+   "text": "i give up when lost,"
   },
   {
-   "id": "g2-a0-l12",
+   "id": "g3-a0-l12",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i call out my allia, and the night helps me come to this land."
+   "lineage": "f0",
+   "text": "i regret in my choices, biork, even if not enough."
   },
   {
-   "id": "g2-a0-l13",
+   "id": "g3-a0-l13",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i hoite the rain, trying to wake it up, saying,"
+   "lineage": "f0",
+   "text": "i imagine a child, lost in my own space."
   },
   {
-   "id": "g2-a0-l14",
+   "id": "g3-a0-l14",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i look at the fairy who seems small, and this"
+   "lineage": "f0",
+   "text": "i have lost my family in a cloud."
   },
   {
-   "id": "g2-a0-l15",
+   "id": "g3-a0-l15",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i bring her bright colors to the world"
+   "lineage": "f0",
+   "text": "i am, the one who lies in my heart."
   },
   {
-   "id": "g2-a0-l16",
+   "id": "g3-a0-l16",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i do here, and at this one speak of the heart of a dragon."
+   "lineage": "f0",
+   "text": "i they come to help him with their dreams."
   },
   {
-   "id": "g2-a0-l17",
+   "id": "g3-a0-l17",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i be sad, too, and the fun we had."
+   "lineage": "f0",
+   "text": "i cat to steal secrets from the world."
   },
   {
-   "id": "g2-a0-l18",
+   "id": "g3-a0-l18",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i give her food, but the kind people fills my mind."
+   "lineage": "f0",
+   "text": "i s is very cold, and i forget it all."
   },
   {
-   "id": "g2-a0-l19",
+   "id": "g3-a0-l19",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i think for the first time,"
+   "lineage": "f0",
+   "text": "i is a kindness ghost who can make life ease their hearts."
   },
   {
-   "id": "g2-a0-l20",
+   "id": "g3-a0-l20",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i hear your soft words and feel her song."
+   "lineage": "f0",
+   "text": "i have been waiting for the sun."
   },
   {
-   "id": "g2-a0-l21",
+   "id": "g3-a0-l21",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i enjoy the stars and the moon."
+   "lineage": "f0",
+   "text": "i never seen a shadow in the night."
   },
   {
-   "id": "g2-a0-l22",
+   "id": "g3-a0-l22",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i sees the sad bird in the sky, who has lost her favorite toy."
+   "lineage": "f0",
+   "text": "i be waiting for a friend, and i hope she sees it too."
   },
   {
-   "id": "g2-a0-l23",
+   "id": "g3-a0-l23",
    "agent": 0,
-   "lineage": "f1",
-   "text": "i need your help"
+   "lineage": "f0",
+   "text": "i amon among the stars."
   },
   {
-   "id": "g2-a1-l00",
+   "id": "g3-a1-l00",
    "agent": 1,
    "lineage": "f1",
-   "text": "i bring a spark of light to help."
+   "text": "i look too small, and i see only his friends."
   },
   {
-   "id": "g2-a1-l01",
+   "id": "g3-a1-l01",
    "agent": 1,
    "lineage": "f1",
-   "text": "i steal a star stone from the sky."
+   "text": "i do welcome what is not my name."
   },
   {
-   "id": "g2-a1-l02",
+   "id": "g3-a1-l02",
    "agent": 1,
    "lineage": "f1",
-   "text": "i could help anyone like the girl in his story, but she just only made her sad."
+   "text": "i help them, but no one comes to visit me."
   },
   {
-   "id": "g2-a1-l03",
+   "id": "g3-a1-l03",
    "agent": 1,
    "lineage": "f1",
-   "text": "i do this being troubles for friends or a happy heart."
+   "text": "i bring a special flower."
   },
   {
-   "id": "g2-a1-l04",
+   "id": "g3-a1-l04",
    "agent": 1,
    "lineage": "f1",
-   "text": "i watch for anyone who seeks my stories."
+   "text": "i wake for help."
   },
   {
-   "id": "g2-a1-l05",
+   "id": "g3-a1-l05",
    "agent": 1,
    "lineage": "f1",
-   "text": "i help the people, and their absence like a stone."
+   "text": "i bring big changes, but the heart is dark."
   },
   {
-   "id": "g2-a1-l06",
+   "id": "g3-a1-l06",
    "agent": 1,
    "lineage": "f1",
-   "text": "i rule to be fun, but i miss the joy around me."
+   "text": "i do, but the answer feels heavy."
   },
   {
-   "id": "g2-a1-l07",
+   "id": "g3-a1-l07",
    "agent": 1,
    "lineage": "f1",
-   "text": "i hear your heart."
+   "text": "i tells you all who can wish to be joyful."
   },
   {
-   "id": "g2-a1-l08",
+   "id": "g3-a1-l08",
    "agent": 1,
    "lineage": "f1",
-   "text": "i rule joy, but i hide in the dark places, waiting for him."
+   "text": "i garden the stars, and i feel the warmth on my skin."
   },
   {
-   "id": "g2-a1-l09",
+   "id": "g3-a1-l09",
    "agent": 1,
    "lineage": "f1",
-   "text": "i do this to love her, or that is not for power."
+   "text": "i be the funniest in the world."
   },
   {
-   "id": "g2-a1-l10",
+   "id": "g3-a1-l10",
    "agent": 1,
    "lineage": "f1",
-   "text": "i gather stories, and to remember, i need your kind heart."
+   "text": "i do not need the art of love ; friends can feel too short."
   },
   {
-   "id": "g2-a1-l11",
+   "id": "g3-a1-l11",
    "agent": 1,
    "lineage": "f1",
-   "text": "i share stories of the forest, where animals play and birds sing."
+   "text": "i will share my wishes for happiness."
   },
   {
-   "id": "g2-a1-l12",
+   "id": "g3-a1-l12",
    "agent": 1,
    "lineage": "f1",
-   "text": "i hear her laughter."
+   "text": "i play because i give my gifts for kindness."
   },
   {
-   "id": "g2-a1-l13",
+   "id": "g3-a1-l13",
    "agent": 1,
    "lineage": "f1",
-   "text": "i do a trickster wea for the wrongs"
+   "text": "i be named lily looking for your friends."
   },
   {
-   "id": "g2-a1-l14",
+   "id": "g3-a1-l14",
    "agent": 1,
    "lineage": "f1",
-   "text": "i find a magical crystal to bring happiness."
+   "text": "i hear the more people say, my words shine bright"
   },
   {
-   "id": "g2-a1-l15",
+   "id": "g3-a1-l15",
    "agent": 1,
    "lineage": "f1",
-   "text": "i help them, but our day is not kind."
+   "text": "i hear the story of a magic flower that can bring happiness."
   },
   {
-   "id": "g2-a1-l16",
+   "id": "g3-a1-l16",
    "agent": 1,
    "lineage": "f1",
-   "text": "i do, and the girl is shiver."
+   "text": "i make people laugh, but i see no one frowns."
   },
   {
-   "id": "g2-a1-l17",
+   "id": "g3-a1-l17",
    "agent": 1,
    "lineage": "f1",
-   "text": "i seek to help alex find it."
+   "text": "i save the flower, and if you ever care, i can bring her here."
   },
   {
-   "id": "g2-a1-l18",
+   "id": "g3-a1-l18",
    "agent": 1,
    "lineage": "f1",
-   "text": "i am here to help you find kindness."
+   "text": "i do you up there."
   },
   {
-   "id": "g2-a1-l19",
+   "id": "g3-a1-l19",
    "agent": 1,
    "lineage": "f1",
-   "text": "i sing and sing, but no one hears me."
+   "text": "i do the one who can change the world, and with his voice, i need your help."
   },
   {
-   "id": "g2-a1-l20",
+   "id": "g3-a1-l20",
    "agent": 1,
    "lineage": "f1",
-   "text": "i rule you all feared this place."
+   "text": "i see your music, your sparks, even in the dark."
   },
   {
-   "id": "g2-a1-l21",
+   "id": "g3-a1-l21",
    "agent": 1,
    "lineage": "f1",
-   "text": "i bring gifts from all who are"
+   "text": "i t look happy."
   },
   {
-   "id": "g2-a1-l22",
+   "id": "g3-a1-l22",
    "agent": 1,
    "lineage": "f1",
-   "text": "i give to him for stories and treasures."
+   "text": "i hear the whispers of a group."
   },
   {
-   "id": "g2-a1-l23",
+   "id": "g3-a1-l23",
    "agent": 1,
    "lineage": "f1",
-   "text": "i dance, and you smile at the stars."
+   "text": "i see your heart, and i feel joy like sunlight."
   },
   {
-   "id": "g2-a2-l00",
+   "id": "g3-a2-l00",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i an explorer."
+   "lineage": "f1",
+   "text": "i of your kind, and how you love your dreams can come to me"
   },
   {
-   "id": "g2-a2-l01",
+   "id": "g3-a2-l01",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i be lost in the crowd, searching for lost love."
+   "lineage": "f1",
+   "text": "i am as the sun shines bright."
   },
   {
-   "id": "g2-a2-l02",
+   "id": "g3-a2-l02",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i take a chance to visit one, and i wanted to know what was real."
+   "lineage": "f1",
+   "text": "i be lonely, and how you feel alone"
   },
   {
-   "id": "g2-a2-l03",
+   "id": "g3-a2-l03",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i sit for a time to fixing the broken his family."
+   "lineage": "f1",
+   "text": "i seek a lost star that gave light."
   },
   {
-   "id": "g2-a2-l04",
+   "id": "g3-a2-l04",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i wake you from my heart."
+   "lineage": "f1",
+   "text": "i look sad, and a dark shadow guards who are stealing dreams"
   },
   {
-   "id": "g2-a2-l05",
+   "id": "g3-a2-l05",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i look for a clue to remember the tales of love."
+   "lineage": "f1",
+   "text": "i not only bring candy, but she wants to find the best, but she feels sad."
   },
   {
-   "id": "g2-a2-l06",
+   "id": "g3-a2-l06",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i love to play in my garden, my brother and mad."
+   "lineage": "f1",
+   "text": "i enter the dark cave."
   },
   {
-   "id": "g2-a2-l07",
+   "id": "g3-a2-l07",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i m blgeed by their love for technony."
+   "lineage": "f1",
+   "text": "i think for you."
   },
   {
-   "id": "g2-a2-l08",
+   "id": "g3-a2-l08",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i twinkle can help you, but no one believes my name."
+   "lineage": "f1",
+   "text": "i seek to hide my true self"
   },
   {
-   "id": "g2-a2-l09",
+   "id": "g3-a2-l09",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i spot the keeper and continue its story."
+   "lineage": "f1",
+   "text": "i look at the big, green leaves."
   },
   {
-   "id": "g2-a2-l10",
+   "id": "g3-a2-l10",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i am here to find my child."
+   "lineage": "f1",
+   "text": "i share dreams with the animals and the blue flower."
   },
   {
-   "id": "g2-a2-l11",
+   "id": "g3-a2-l11",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i only admire it, hiding behind broken glass."
+   "lineage": "f1",
+   "text": "i tell the stars if you wish to come."
   },
   {
-   "id": "g2-a2-l12",
+   "id": "g3-a2-l12",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i amnesia for being kind and helping others."
+   "lineage": "f1",
+   "text": "i ll bring the light, but the dark ones is not what they look"
   },
   {
-   "id": "g2-a2-l13",
+   "id": "g3-a2-l13",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i be alone."
+   "lineage": "f1",
+   "text": "i do anything else, the one who can help the kids back home"
   },
   {
-   "id": "g2-a2-l14",
+   "id": "g3-a2-l14",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i often dream to play with his children on that big, shining moon."
+   "lineage": "f1",
+   "text": "i wish to be full of joy, but i am not happy for her, and how kindness are happy."
   },
   {
-   "id": "g2-a2-l15",
+   "id": "g3-a2-l15",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i where a girl is under the same light, she sees her sister's dreams."
+   "lineage": "f1",
+   "text": "i rule the colors of the sky, and the people come to the light."
   },
   {
-   "id": "g2-a2-l16",
+   "id": "g3-a2-l16",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i bel have been the fake dinosaur, a brave hero to a mighty ruler, and for both of life, they must"
+   "lineage": "f1",
+   "text": "i do the fun and give you friendship."
   },
   {
-   "id": "g2-a2-l17",
+   "id": "g3-a2-l17",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i sister, but no one loves him, only silences."
+   "lineage": "f1",
+   "text": "i hold a special rock and give it to you."
   },
   {
-   "id": "g2-a2-l18",
+   "id": "g3-a2-l18",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i look lost in need, feeling a dark breath within."
+   "lineage": "f1",
+   "text": "i do your best, and this one talks sweet like rainbows."
   },
   {
-   "id": "g2-a2-l19",
+   "id": "g3-a2-l19",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i take the most neceria from the skies."
+   "lineage": "f1",
+   "text": "i see her kindness grow."
   },
   {
-   "id": "g2-a2-l20",
+   "id": "g3-a2-l20",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i end beneath a galaxy, where dreams and laughter floated among the stars."
+   "lineage": "f1",
+   "text": "i tell you to be sad."
   },
   {
-   "id": "g2-a2-l21",
+   "id": "g3-a2-l21",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i taunn they help him through tough times and the importance of helping others."
+   "lineage": "f1",
+   "text": "i listen to the small fairy of the fairy."
   },
   {
-   "id": "g2-a2-l22",
+   "id": "g3-a2-l22",
    "agent": 2,
-   "lineage": "f0",
-   "text": "i take a step forward."
+   "lineage": "f1",
+   "text": "i can hear the sadness from the flower clouds."
   },
   {
-   "id": "g2-a2-l23",
+   "id": "g3-a2-l23",
    "agent": 2,
+   "lineage": "f1",
+   "text": "i belong to the heroes."
+  },
+  {
+   "id": "g3-a3-l00",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i seek your light"
+  },
+  {
+   "id": "g3-a3-l01",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i say a story of a silly dance that could tell the truths in the neighborhood."
+  },
+  {
+   "id": "g3-a3-l02",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i do, and the words come from them."
+  },
+  {
+   "id": "g3-a3-l03",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i look for those who are sad."
+  },
+  {
+   "id": "g3-a3-l04",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i y here who can talk to the glowing creatures."
+  },
+  {
+   "id": "g3-a3-l05",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i t a time after bed, where you can hide under bed."
+  },
+  {
+   "id": "g3-a3-l06",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i help the birds and the bright stars of the forest."
+  },
+  {
+   "id": "g3-a3-l07",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i do, the laughter of children, but it is dark and sad."
+  },
+  {
+   "id": "g3-a3-l08",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i seek out because you know how you are here."
+  },
+  {
+   "id": "g3-a3-l09",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i find a magic crystal that that could help the forest guard."
+  },
+  {
+   "id": "g3-a3-l10",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i help you, with my magic to help."
+  },
+  {
+   "id": "g3-a3-l11",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i look here for a good heart."
+  },
+  {
+   "id": "g3-a3-l12",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i be the great villain, and i need your help."
+  },
+  {
+   "id": "g3-a3-l13",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i u celebrate the wonders of my world."
+  },
+  {
+   "id": "g3-a3-l14",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i read your story and wave my whispers."
+  },
+  {
+   "id": "g3-a3-l15",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i outside, looking sad, and afraid to try the star stone."
+  },
+  {
+   "id": "g3-a3-l16",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i do, a shadowy boy named leo who loves to enter home."
+  },
+  {
+   "id": "g3-a3-l17",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i quy who loves sweets and tell stories."
+  },
+  {
+   "id": "g3-a3-l18",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i find the wonders of the world."
+  },
+  {
+   "id": "g3-a3-l19",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i help you, but most bright can not be kind."
+  },
+  {
+   "id": "g3-a3-l20",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i bring her bright crystals and paint them to bright."
+  },
+  {
+   "id": "g3-a3-l21",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i look at the mess, and you must help me find more colors"
+  },
+  {
+   "id": "g3-a3-l22",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i hoops, and the people"
+  },
+  {
+   "id": "g3-a3-l23",
+   "agent": 3,
+   "lineage": "f1",
+   "text": "i find your shining light to protect you from the dark."
+  },
+  {
+   "id": "g3-a4-l00",
+   "agent": 4,
    "lineage": "f0",
-   "text": "i just spring, and my letters are once lost to time."
+   "text": "i bid away, looking for guys but did not know it was real."
   },
   {
-   "id": "g2-a3-l00",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i remember, my friend."
-  },
-  {
-   "id": "g2-a3-l01",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i change is often the first step."
-  },
-  {
-   "id": "g2-a3-l02",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i that i am my friend, and you have come in a dream, together in this magical place."
-  },
-  {
-   "id": "g2-a3-l03",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i only laugh and say,"
-  },
-  {
-   "id": "g2-a3-l04",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i ll tell you a story."
-  },
-  {
-   "id": "g2-a3-l05",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i life often wander with surprises today, wondering if i are meant to lead me into this strange place."
-  },
-  {
-   "id": "g2-a3-l06",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i can help you with my skills, and now it is a messenger of my invention."
-  },
-  {
-   "id": "g2-a3-l07",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i have no one ever remembered"
-  },
-  {
-   "id": "g2-a3-l08",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i just reveal their true face, and i want to join them."
-  },
-  {
-   "id": "g2-a3-l09",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i g at the castle, and i believe he will love my village for my help."
-  },
-  {
-   "id": "g2-a3-l10",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i would help us sneak away and keep them safe."
-  },
-  {
-   "id": "g2-a3-l11",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i ever have a heart of candy and cruelty."
-  },
-  {
-   "id": "g2-a3-l12",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i not be here for seeing a lost world and lies, but i am not."
-  },
-  {
-   "id": "g2-a3-l13",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i am a guide and want to make you laugh."
-  },
-  {
-   "id": "g2-a3-l14",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i once help you feel better."
-  },
-  {
-   "id": "g2-a3-l15",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i like a warm smile."
-  },
-  {
-   "id": "g2-a3-l16",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i was once a happy day, but it changed me."
-  },
-  {
-   "id": "g2-a3-l17",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i be your daughter of the old town."
-  },
-  {
-   "id": "g2-a3-l18",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i have been when i reveal my heart to the world."
-  },
-  {
-   "id": "g2-a3-l19",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i har darkness into their place and will be kinder."
-  },
-  {
-   "id": "g2-a3-l20",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i like my flowers and ask for enough to help us grow someworthy flowers."
-  },
-  {
-   "id": "g2-a3-l21",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i am here to take the knowledge we off seek."
-  },
-  {
-   "id": "g2-a3-l22",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i look for my friend, who has left it by the big school."
-  },
-  {
-   "id": "g2-a3-l23",
-   "agent": 3,
-   "lineage": "f6",
-   "text": "i ofy, haven't you know they seem friendly?"
-  },
-  {
-   "id": "g2-a4-l00",
+   "id": "g3-a4-l01",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i will need your help to your crystal wands."
+   "lineage": "f0",
+   "text": "i e's where a girl discovered a hidden treasure."
   },
   {
-   "id": "g2-a4-l01",
+   "id": "g3-a4-l02",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i do flips among the stars."
+   "lineage": "f0",
+   "text": "i flrily, looking up at it, eyes wide."
   },
   {
-   "id": "g2-a4-l02",
+   "id": "g3-a4-l03",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i teach the joy you did not be true."
+   "lineage": "f0",
+   "text": "i fail, for you know that i am brave, but at no, i is just the one to wonder."
   },
   {
-   "id": "g2-a4-l03",
+   "id": "g3-a4-l04",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i create a space of colors and stories."
+   "lineage": "f0",
+   "text": "i end the gainor for a time that has no soundness."
   },
   {
-   "id": "g2-a4-l04",
+   "id": "g3-a4-l05",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i do not want kind, but i feel sad."
+   "lineage": "f0",
+   "text": "i trip a flower, and i can see dreams of beauty."
   },
   {
-   "id": "g2-a4-l05",
+   "id": "g3-a4-l06",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i make the girl with the green flowers."
+   "lineage": "f0",
+   "text": "i t your heart, a majornal soul."
   },
   {
-   "id": "g2-a4-l06",
+   "id": "g3-a4-l07",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i explore a dream of a star."
+   "lineage": "f0",
+   "text": "i dint was playing, i lost a piece of my own."
   },
   {
-   "id": "g2-a4-l07",
+   "id": "g3-a4-l08",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i trust you to help the planet below."
+   "lineage": "f0",
+   "text": "i c grandma is leaving for him to feel what can happen."
   },
   {
-   "id": "g2-a4-l08",
+   "id": "g3-a4-l09",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i seek to tell stories, and one day, i know i have known many others who want to hear tales."
+   "lineage": "f0",
+   "text": "i mom wandered to their neighbor's house, a kind friend from far away."
   },
   {
-   "id": "g2-a4-l09",
+   "id": "g3-a4-l10",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i t better until you remember the joy of laughter and the happiness in our town."
+   "lineage": "f0",
+   "text": "i be lost in my quiet town, wishing to help the stranger."
   },
   {
-   "id": "g2-a4-l10",
+   "id": "g3-a4-l11",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i learn to laugh, but the silly creatures are sad."
+   "lineage": "f0",
+   "text": "i take you on a great quest."
   },
   {
-   "id": "g2-a4-l11",
+   "id": "g3-a4-l12",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i listen for a time you looking for food."
+   "lineage": "f0",
+   "text": "i only heard the tales of the keeper of lost memories, but she knows that memory is the true treasure."
   },
   {
-   "id": "g2-a4-l12",
+   "id": "g3-a4-l13",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i look, who finds this place."
+   "lineage": "f0",
+   "text": "i wake to have seen a chance to weave strange shadows, searching for lost souls who once held the dreams of love."
   },
   {
-   "id": "g2-a4-l13",
+   "id": "g3-a4-l14",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i close our eyes and wish to be friends."
+   "lineage": "f0",
+   "text": "i am seeing lost city, but today it is ested in the great city of happiness."
   },
   {
-   "id": "g2-a4-l14",
+   "id": "g3-a4-l15",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i write on a piece of candy"
+   "lineage": "f0",
+   "text": "i am searching for lost love."
   },
   {
-   "id": "g2-a4-l15",
+   "id": "g3-a4-l16",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i do here, and wishes can change the world."
+   "lineage": "f0",
+   "text": "i y you before her, i will tell her a story."
   },
   {
-   "id": "g2-a4-l16",
+   "id": "g3-a4-l17",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i o laughter after sharing stories and playing games."
+   "lineage": "f0",
+   "text": "i who is there to visit."
   },
   {
-   "id": "g2-a4-l17",
+   "id": "g3-a4-l18",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i look, and the flowers sing for the night."
+   "lineage": "f0",
+   "text": "i end the truth but blind one to its happiness."
   },
   {
-   "id": "g2-a4-l18",
+   "id": "g3-a4-l19",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i hold a magic flower and give it to those inside."
+   "lineage": "f0",
+   "text": "i r, and i can feel your wonder."
   },
   {
-   "id": "g2-a4-l19",
+   "id": "g3-a4-l20",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i follow the songs of the forest."
+   "lineage": "f0",
+   "text": "i qu the townsfolk outside, searching for signs of a signal."
   },
   {
-   "id": "g2-a4-l20",
+   "id": "g3-a4-l21",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i find your friend to share this moment."
+   "lineage": "f0",
+   "text": "i be special, to make my friend's heart warm in my soul."
   },
   {
-   "id": "g2-a4-l21",
+   "id": "g3-a4-l22",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i wake this up and ask for help."
+   "lineage": "f0",
+   "text": "i take what never turned into a gentle giant."
   },
   {
-   "id": "g2-a4-l22",
+   "id": "g3-a4-l23",
    "agent": 4,
-   "lineage": "f1",
-   "text": "i gather fun things like that if you found your treasures."
+   "lineage": "f0",
+   "text": "i chuckle and call a fire for fixing life."
   },
   {
-   "id": "g2-a4-l23",
-   "agent": 4,
-   "lineage": "f1",
-   "text": "i next time he will come, and this one has the best food"
-  },
-  {
-   "id": "g2-a5-l00",
+   "id": "g3-a5-l00",
    "agent": 5,
    "lineage": "f1",
-   "text": "i smell the food from the warm sun."
+   "text": "i bring a magic wand."
   },
   {
-   "id": "g2-a5-l01",
+   "id": "g3-a5-l01",
    "agent": 5,
    "lineage": "f1",
-   "text": "i be the friend of a lovely witch."
+   "text": "i see her joy when she appears,"
   },
   {
-   "id": "g2-a5-l02",
+   "id": "g3-a5-l02",
    "agent": 5,
    "lineage": "f1",
-   "text": "i do this by making flowers bloom, but i cannot do this"
+   "text": "i rule a king who who has a shiny crown made of leaves."
   },
   {
-   "id": "g2-a5-l03",
+   "id": "g3-a5-l03",
    "agent": 5,
    "lineage": "f1",
-   "text": "i look sad, and the stars outside this night."
+   "text": "i rule the little creature and the giant robot who thank you for being me feel better."
   },
   {
-   "id": "g2-a5-l04",
+   "id": "g3-a5-l04",
    "agent": 5,
    "lineage": "f1",
-   "text": "i remember from a story about a magical cloud that could dance."
+   "text": "i e the time - dance to bring out funny, and this one made everyone laugh."
   },
   {
-   "id": "g2-a5-l05",
+   "id": "g3-a5-l05",
    "agent": 5,
    "lineage": "f1",
-   "text": "i want your warmth back, and i want to shine for my friends."
+   "text": "i remembers all the fun times with my friends"
   },
   {
-   "id": "g2-a5-l06",
+   "id": "g3-a5-l06",
    "agent": 5,
    "lineage": "f1",
-   "text": "i do there to make a fun"
+   "text": "i help you find the way."
   },
   {
-   "id": "g2-a5-l07",
+   "id": "g3-a5-l07",
    "agent": 5,
    "lineage": "f1",
-   "text": "i help you, the girl who is helpful."
+   "text": "i be lonely, wishing for a friend."
   },
   {
-   "id": "g2-a5-l08",
+   "id": "g3-a5-l08",
    "agent": 5,
    "lineage": "f1",
-   "text": "i do here because i know you are."
+   "text": "i can create magic by sharing my gifts with the creatures."
   },
   {
-   "id": "g2-a5-l09",
+   "id": "g3-a5-l09",
    "agent": 5,
    "lineage": "f1",
-   "text": "i do the best, but the guardian is not a monster."
+   "text": "i rule, but you make it up to too big, sparkling dust."
   },
   {
-   "id": "g2-a5-l10",
+   "id": "g3-a5-l10",
    "agent": 5,
    "lineage": "f1",
-   "text": "i do, and this one wants to talk to her."
+   "text": "i watch from afar when the stars come out and stares up."
   },
   {
-   "id": "g2-a5-l11",
+   "id": "g3-a5-l11",
    "agent": 5,
    "lineage": "f1",
-   "text": "i bring the fun he could see, and my love for sprinkles in the air"
+   "text": "i that laughter shares my riddle with everyone."
   },
   {
-   "id": "g2-a5-l12",
+   "id": "g3-a5-l12",
    "agent": 5,
    "lineage": "f1",
-   "text": "i look here and share my stories, and i say no one listens."
+   "text": "i sing a sweet song of the cloud."
   },
   {
-   "id": "g2-a5-l13",
+   "id": "g3-a5-l13",
    "agent": 5,
    "lineage": "f1",
-   "text": "i bloom in a different way, and your colors look bright."
+   "text": "i wish to be your light."
   },
   {
-   "id": "g2-a5-l14",
+   "id": "g3-a5-l14",
    "agent": 5,
    "lineage": "f1",
-   "text": "i lead your friends to the secret place."
+   "text": "i be the bright and cool."
   },
   {
-   "id": "g2-a5-l15",
+   "id": "g3-a5-l15",
    "agent": 5,
    "lineage": "f1",
-   "text": "i do, but no one comes to the town."
+   "text": "i look for your shiny stone."
   },
   {
-   "id": "g2-a5-l16",
+   "id": "g3-a5-l16",
    "agent": 5,
    "lineage": "f1",
-   "text": "i do what is big and had a basket in my place."
+   "text": "i do the silly who can play with many jokes."
   },
   {
-   "id": "g2-a5-l17",
+   "id": "g3-a5-l17",
    "agent": 5,
    "lineage": "f1",
-   "text": "i watch from the shadows, calling for my home."
+   "text": "i do the food food."
   },
   {
-   "id": "g2-a5-l18",
+   "id": "g3-a5-l18",
    "agent": 5,
    "lineage": "f1",
-   "text": "i hoer the voice if she wants to hear my story."
+   "text": "i rec music that he can make anyone smile, but i fear him is not good."
   },
   {
-   "id": "g2-a5-l19",
+   "id": "g3-a5-l19",
    "agent": 5,
    "lineage": "f1",
-   "text": "i am with memories."
+   "text": "i find a way to help."
   },
   {
-   "id": "g2-a5-l20",
+   "id": "g3-a5-l20",
    "agent": 5,
    "lineage": "f1",
-   "text": "i rule the kind heart like that, and for the one who loves to laugh."
+   "text": "i be the alone, and to you, everyone is afraid."
   },
   {
-   "id": "g2-a5-l21",
+   "id": "g3-a5-l21",
    "agent": 5,
    "lineage": "f1",
-   "text": "i want to help you"
+   "text": "i ask for help."
   },
   {
-   "id": "g2-a5-l22",
+   "id": "g3-a5-l22",
    "agent": 5,
    "lineage": "f1",
-   "text": "i seek the stories of a magic gem that gave every kind heart."
+   "text": "i dance to the star and share the joy of music."
   },
   {
-   "id": "g2-a5-l23",
+   "id": "g3-a5-l23",
    "agent": 5,
    "lineage": "f1",
-   "text": "i have big dreams and those who find the treasure inside."
+   "text": "i free from the shadows, but i feel lost."
   },
   {
-   "id": "g2-a6-l00",
+   "id": "g3-a6-l00",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i have lost your memories, hoping for a sign."
+   "lineage": "i3.6",
+   "text": "i do not share the truth behind love or food."
   },
   {
-   "id": "g2-a6-l01",
+   "id": "g3-a6-l01",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i you have a great night."
+   "lineage": "i3.6",
+   "text": "i more time are right, but i will take you with them both."
   },
   {
-   "id": "g2-a6-l02",
+   "id": "g3-a6-l02",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i am coming for you."
+   "lineage": "i3.6",
+   "text": "i do to trust in the dark and wants to follow my dreams."
   },
   {
-   "id": "g2-a6-l03",
+   "id": "g3-a6-l03",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i be invisible but never returned."
+   "lineage": "i3.6",
+   "text": "i when you look for magic in being unseen."
   },
   {
-   "id": "g2-a6-l04",
+   "id": "g3-a6-l04",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i is the warmth of the sun, the life, and her story."
+   "lineage": "i3.6",
+   "text": "i look back to seek my answer."
   },
   {
-   "id": "g2-a6-l05",
+   "id": "g3-a6-l05",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i hornsively, but this was myst to the night."
+   "lineage": "i3.6",
+   "text": "i look to the stars, but how can i help you?"
   },
   {
-   "id": "g2-a6-l06",
+   "id": "g3-a6-l06",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i lead to the stars, places they want to know."
+   "lineage": "i3.6",
+   "text": "i remember how to dance, to make bells that sing."
   },
   {
-   "id": "g2-a6-l07",
+   "id": "g3-a6-l07",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i remember the time they are the best in the land."
+   "lineage": "i3.6",
+   "text": "i have a secret is a special stone, but no one loves me."
   },
   {
-   "id": "g2-a6-l08",
+   "id": "g3-a6-l08",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i be lonely in a forgotten place, searching for a sign of love."
+   "lineage": "i3.6",
+   "text": "i do stories of my wilting."
   },
   {
-   "id": "g2-a6-l09",
+   "id": "g3-a6-l09",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i look and feels lonely."
+   "lineage": "i3.6",
+   "text": "i , oh cloud, always because it's time."
   },
   {
-   "id": "g2-a6-l10",
+   "id": "g3-a6-l10",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i will help those we met."
+   "lineage": "i3.6",
+   "text": "i will help you remember who you are."
   },
   {
-   "id": "g2-a6-l11",
+   "id": "g3-a6-l11",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i offering to join your friends, and how they must change."
+   "lineage": "i3.6",
+   "text": "i d your kindness, the good to make people happy."
   },
   {
-   "id": "g2-a6-l12",
+   "id": "g3-a6-l12",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i take you on a time travel, wherever a hero once."
+   "lineage": "i3.6",
+   "text": "i , you are as human again, and to leave like every person i believes in the love."
   },
   {
-   "id": "g2-a6-l13",
+   "id": "g3-a6-l13",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i m lena and her family."
+   "lineage": "i3.6",
+   "text": "i saw a shadow watching from the dark clouds."
   },
   {
-   "id": "g2-a6-l14",
+   "id": "g3-a6-l14",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i have lost your only."
+   "lineage": "i3.6",
+   "text": "i to grow food for friends, even in different places, and others could enjoy."
   },
   {
-   "id": "g2-a6-l15",
+   "id": "g3-a6-l15",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i lonely, even in a magical world."
+   "lineage": "i3.6",
+   "text": "i always look at this powerful friend."
   },
   {
-   "id": "g2-a6-l16",
+   "id": "g3-a6-l16",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i zte, hearing secrets from below."
+   "lineage": "i3.6",
+   "text": "i are the invisible among the laughter that leads us to share."
   },
   {
-   "id": "g2-a6-l17",
+   "id": "g3-a6-l17",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i ' s there was a secret society that took her away from the forest one spoke of."
+   "lineage": "i3.6",
+   "text": "i we face our fears, even when you have to leave."
   },
   {
-   "id": "g2-a6-l18",
+   "id": "g3-a6-l18",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i always seek a place, but now i am just a voice."
+   "lineage": "i3.6",
+   "text": "i is in our hearts, using it to enter."
   },
   {
-   "id": "g2-a6-l19",
+   "id": "g3-a6-l19",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i te you want to be had a party with its friends."
+   "lineage": "i3.6",
+   "text": "i meet you the mighty king if you wish to join us."
   },
   {
-   "id": "g2-a6-l20",
+   "id": "g3-a6-l20",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i is the only two who save the festival long ago."
+   "lineage": "i3.6",
+   "text": "i d love to serve us safely."
   },
   {
-   "id": "g2-a6-l21",
+   "id": "g3-a6-l21",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i learn to help, but no one is there."
+   "lineage": "i3.6",
+   "text": "i is just think of living i think he feels lonely."
   },
   {
-   "id": "g2-a6-l22",
+   "id": "g3-a6-l22",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i end up on an island far away"
+   "lineage": "i3.6",
+   "text": "i bring to rule people."
   },
   {
-   "id": "g2-a6-l23",
+   "id": "g3-a6-l23",
    "agent": 6,
-   "lineage": "f0",
-   "text": "i sit in a land of dreams and joy, where a girl lies before her dreams crushed."
+   "lineage": "i3.6",
+   "text": "i here are shy, just as he feels what he cannot leave."
   },
   {
-   "id": "g2-a7-l00",
+   "id": "g3-a7-l00",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have been a famous jester of the stars"
+   "lineage": "i3.7",
+   "text": "i think for a long, bad guest."
   },
   {
-   "id": "g2-a7-l01",
+   "id": "g3-a7-l01",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have a great act, but you must also need the sun."
+   "lineage": "i3.7",
+   "text": "i do not like it is kind."
   },
   {
-   "id": "g2-a7-l02",
+   "id": "g3-a7-l02",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i all great adventures, looking for the red apple that can help."
+   "lineage": "i3.7",
+   "text": "i look for someone to understand this giant"
   },
   {
-   "id": "g2-a7-l03",
+   "id": "g3-a7-l03",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i even feel something more beautiful than this before."
+   "lineage": "i3.7",
+   "text": "i look out of your heart, and i know this is the most important kind of magic."
   },
   {
-   "id": "g2-a7-l04",
+   "id": "g3-a7-l04",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i see that my friends can trust us, saying we can fly high above."
+   "lineage": "i3.7",
+   "text": "i have lost something,"
   },
   {
-   "id": "g2-a7-l05",
+   "id": "g3-a7-l05",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have a story about a unicorn of dreams."
+   "lineage": "i3.7",
+   "text": "i get to the haunted castle."
   },
   {
-   "id": "g2-a7-l06",
+   "id": "g3-a7-l06",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i told you to ask for your friends."
+   "lineage": "i3.7",
+   "text": "i be lonely because i hurt all along."
   },
   {
-   "id": "g2-a7-l07",
+   "id": "g3-a7-l07",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i give you a wish, but i felt a soft warmth in their eyes."
+   "lineage": "i3.7",
+   "text": "i is showing you a secret."
   },
   {
-   "id": "g2-a7-l08",
+   "id": "g3-a7-l08",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have come with a story to share how the forest is alive."
+   "lineage": "i3.7",
+   "text": "i can feel lonely."
   },
   {
-   "id": "g2-a7-l09",
+   "id": "g3-a7-l09",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have been a keeper in a time."
+   "lineage": "i3.7",
+   "text": "i ex - i am the hero, and without it, i can be part of the hero."
   },
   {
-   "id": "g2-a7-l10",
+   "id": "g3-a7-l10",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have a kind too, and i need your kindness."
+   "lineage": "i3.7",
+   "text": "i be lost and have dreams."
   },
   {
-   "id": "g2-a7-l11",
+   "id": "g3-a7-l11",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i used to hide until i learn to understand."
+   "lineage": "i3.7",
+   "text": "i not know how it is."
   },
   {
-   "id": "g2-a7-l12",
+   "id": "g3-a7-l12",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i watched you, and will you help me fly with it."
+   "lineage": "i3.7",
+   "text": "i look lost,"
   },
   {
-   "id": "g2-a7-l13",
+   "id": "g3-a7-l13",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i seek to tell the story of the stars."
+   "lineage": "i3.7",
+   "text": "i have lost my son, leo"
   },
   {
-   "id": "g2-a7-l14",
+   "id": "g3-a7-l14",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have a tale about a land where flowers bloomed in the skies."
+   "lineage": "i3.7",
+   "text": "i look for answers,"
   },
   {
-   "id": "g2-a7-l15",
+   "id": "g3-a7-l15",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have been the one in the past."
+   "lineage": "i3.7",
+   "text": "i should have our spaceness or let my fear change in."
   },
   {
-   "id": "g2-a7-l16",
+   "id": "g3-a7-l16",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have a great idea, but this one is special."
+   "lineage": "i3.7",
+   "text": "i need help to find out something more."
   },
   {
-   "id": "g2-a7-l17",
+   "id": "g3-a7-l17",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i seek to understand why they are, but we sail together to a story,"
+   "lineage": "i3.7",
+   "text": "i like the det detective."
   },
   {
-   "id": "g2-a7-l18",
+   "id": "g3-a7-l18",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i do not know where you come from, but you can learn to join."
+   "lineage": "i3.7",
+   "text": "i e to be lost and lonely."
   },
   {
-   "id": "g2-a7-l19",
+   "id": "g3-a7-l19",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i used to tell you tales of friendship and love."
+   "lineage": "i3.7",
+   "text": "i look for help."
   },
   {
-   "id": "g2-a7-l20",
+   "id": "g3-a7-l20",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i like to dance, once feared, but now it is just a thought."
+   "lineage": "i3.7",
+   "text": "i look for my family for the festival of light."
   },
   {
-   "id": "g2-a7-l21",
+   "id": "g3-a7-l21",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have come from the stars, but it is lost to time."
+   "lineage": "i3.7",
+   "text": "i and wake up to them."
   },
   {
-   "id": "g2-a7-l22",
+   "id": "g3-a7-l22",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have one day to recogn your joy."
+   "lineage": "i3.7",
+   "text": "i na - look for the biggest flower in the galaxy."
   },
   {
-   "id": "g2-a7-l23",
+   "id": "g3-a7-l23",
    "agent": 7,
-   "lineage": "i2.7",
-   "text": "i have been a brave knight, but i can show you the way to true friends."
+   "lineage": "i3.7",
+   "text": "i should be like that in the forest, my heart is full of light."
   }
  ]
 }
